@@ -32,11 +32,9 @@
 
 **屏幕模组：**
 
-屏幕模组为单色点阵液晶，分辨率为128*64，主要分为两个部分：液晶屏和背光板。
+屏幕模组为单色点阵液晶，分辨率为128*64，主要分为两个部分：[液晶屏](https://item.taobao.com/item.htm?spm=a1z09.2.0.0.6c012e8dXCnkcR&id=526993827339&_u=g7t9quq15e7)和[背光板](https://item.taobao.com/item.htm?spm=a1z09.2.0.0.6c012e8dXCnkcR&id=527041765378&_u=g7t9quq96ad)。
 
-液晶屏链接：https://item.taobao.com/item.htm?spm=a1z09.2.0.0.6c012e8dXCnkcR&id=526993827339&_u=g7t9quq15e7
-
-背光板链接：https://item.taobao.com/item.htm?spm=a1z09.2.0.0.6c012e8dXCnkcR&id=527041765378&_u=g7t9quq96ad
+液晶屏模组尽量选择一样的，因不同液晶屏的接口方式、驱动程序或有不同。其他型号的液晶屏要想使用，需要修改硬件接口或软件驱动才能支持。
 
 **组装：**
 
