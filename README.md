@@ -27,7 +27,7 @@
 
 **电池选型：**
 
-4.2V锂电池，容量8000MAh，尺寸为100mm×60mm×9mm(长宽厚)，其中宽度可以适当增加。
+4.2V锂电池，容量8000MAh，尺寸为100mm×60mm×9mm(长×宽×厚)，其中宽度可以适当增加。
 
 电池链接：https://item.taobao.com/item.htm?spm=a1z09.2.0.0.31b92e8dlyA6oc&id=610395536270&_u=g7t9quq8c1c
 
@@ -35,6 +35,11 @@
 
 **屏幕模组：**
 
+屏幕模组为单色点阵液晶，分辨率为128*64，主要分为两个部分：液晶屏和背光板。
+
+液晶屏链接：https://item.taobao.com/item.htm?spm=a1z09.2.0.0.6c012e8dXCnkcR&id=526993827339&_u=g7t9quq15e7
+
+背光板链接：https://item.taobao.com/item.htm?spm=a1z09.2.0.0.6c012e8dXCnkcR&id=527041765378&_u=g7t9quq96ad
 
 ### 软件架构
 
