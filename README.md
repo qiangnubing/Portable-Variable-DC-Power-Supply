@@ -17,7 +17,9 @@
 
 ### 硬件架构
 
-**电路板说明：** 
+硬件主要由电路主板、液晶屏、锂电池、3D打印外壳和若干螺丝螺柱构成。
+
+**电路主板说明：** 
 
 ![PCB-正面](https://gitee.com/lv_tong/Portable-Variable-DC-Power-Supply/raw/master/4.Images/PCB-%E6%AD%A3%E9%9D%A2.jpg "在这里输入图片标题")
 
