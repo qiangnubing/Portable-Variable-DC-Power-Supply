@@ -17,8 +17,11 @@
 
 ### 硬件架构
 
-**主电路板：** 
+**电路板说明：** 
 
+![PCB-正面](https://gitee.com/lv_tong/Portable-Variable-DC-Power-Supply/raw/master/4.Images/PCB-%E6%AD%A3%E9%9D%A2.jpg "在这里输入图片标题")
+
+![PCB-背面](https://gitee.com/lv_tong/Portable-Variable-DC-Power-Supply/raw/master/4.Images/PCB-%E8%83%8C%E9%9D%A2.jpg "在这里输入图片标题")
 
 **电池选型：**
 
