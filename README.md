@@ -27,7 +27,7 @@
 
 **电池选型：**
 
-我所用的电池为4.2V[锂电池](https://item.taobao.com/item.htm?spm=a1z09.2.0.0.31b92e8dlyA6oc&id=610395536270&_u=g7t9quq8c1c)，容量8000MAh，尺寸为100mm×60mm×9mm(长×宽×厚)。也可自己选择其他电池购买，只要尺寸符合上述要求即可。
+我所用的[电池](https://item.taobao.com/item.htm?spm=a1z09.2.0.0.31b92e8dlyA6oc&id=610395536270&_u=g7t9quq8c1c)容量为8000MAh，尺寸为100mm×60mm×9mm(长×宽×厚)。也可自己选择其他电池购买，只要尺寸符合上述要求即可。
 
 **屏幕模组：**
 
