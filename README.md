@@ -41,7 +41,9 @@
 
 ### 软件架构
 
-XXXXXXXXXXXXXXXXXXXXXXX
+1. 程序设计: Keil5
+2. PCB设计：AltiumDseigner2020
+3. 外壳设计：Fusion360
 
 ### 使用说明
 
