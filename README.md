@@ -37,7 +37,7 @@
 
 **组装：**
 
-![组装步骤](https://gitee.com/lv_tong/Portable-Variable-DC-Power-Supply/blob/master/4.Images/%E7%BB%84%E8%A3%85.gif "组装步骤")
+![输入图片说明](https://gitee.com/lv_tong/Portable-Variable-DC-Power-Supply/raw/master/4.Images/%E7%BB%84%E8%A3%85.gif "在这里输入图片标题")
 
 ### 软件架构
 
