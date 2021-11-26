@@ -17,7 +17,7 @@
 
 ### 硬件架构
 
-硬件主要由电路板、锂电池、液晶屏、3D打印外壳和若干螺丝螺柱构成。
+硬件主要由电路板、液晶屏、锂电池、3D打印外壳和若干螺丝螺柱构成。
 
 **电路板：** 
 
@@ -25,15 +25,15 @@
 
 ![PCB-背面](https://gitee.com/lv_tong/Portable-Variable-DC-Power-Supply/raw/master/4.Images/PCB-%E8%83%8C%E9%9D%A2.jpg "PCB-背面")
 
-**锂电池：**
-
-我所用的[电池](https://item.taobao.com/item.htm?spm=a1z09.2.0.0.31b92e8dlyA6oc&id=610395536270&_u=g7t9quq8c1c)容量为8000MAh，尺寸为100mm×60mm×9mm(长×宽×厚)。也可选择其他电池购买，尺寸符合上述要求即可。
-
 **液晶屏：**
 
 屏幕模组为单色点阵液晶，分辨率为128*64，主要分为两个部分：[液晶屏](https://item.taobao.com/item.htm?spm=a1z09.2.0.0.6c012e8dXCnkcR&id=526993827339&_u=g7t9quq15e7)和[背光板](https://item.taobao.com/item.htm?spm=a1z09.2.0.0.6c012e8dXCnkcR&id=527041765378&_u=g7t9quq96ad)。
 
 因不同液晶屏的接口方式、驱动程序或有不同，目前硬件及程序只支持当前液晶屏，其他液晶屏大概率不能支持，所以尽量选择同款液晶。
+
+**锂电池：**
+
+我所用的[电池](https://item.taobao.com/item.htm?spm=a1z09.2.0.0.31b92e8dlyA6oc&id=610395536270&_u=g7t9quq8c1c)容量为8000MAh，尺寸为100mm×60mm×9mm(长×宽×厚)。也可选择其他电池购买，尺寸符合上述要求即可。
 
 **外壳：**
 
