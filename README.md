@@ -21,9 +21,9 @@
 
 **电路板：** 
 
-![PCB-正面](https://gitee.com/lv_tong/Portable-Variable-DC-Power-Supply/raw/master/4.Images/PCB-%E6%AD%A3%E9%9D%A2.jpg "PCB-正面")
+![输入图片说明](4.Images/PCB-%E6%AD%A3%E9%9D%A2.jpg)
 
-![PCB-背面](https://gitee.com/lv_tong/Portable-Variable-DC-Power-Supply/raw/master/4.Images/PCB-%E8%83%8C%E9%9D%A2.jpg "PCB-背面")
+![输入图片说明](4.Images/PCB-%E8%83%8C%E9%9D%A2.jpg)
 
 **液晶屏：**
 
@@ -47,7 +47,7 @@
 
 **安装说明：**
 
-![输入图片说明](https://gitee.com/lv_tong/Portable-Variable-DC-Power-Supply/raw/master/4.Images/%E7%BB%84%E8%A3%85.gif "在这里输入图片标题")
+![输入图片说明](4.Images/%E7%BB%84%E8%A3%85.gif)
 
 ### 软件架构
 
@@ -57,7 +57,9 @@
 
 ### 使用说明
 
-XXXXXXXXXXXXXXXXXXXXXXX
+![输入图片说明](4.Images/%E5%AE%9E%E6%9C%BA-%E8%AF%B4%E6%98%8E.jpg)
+
+
 
 ### 参与贡献
 
