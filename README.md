@@ -1,6 +1,6 @@
 # 便携式可调直流电源
 
-观看该项目可点击视频：XXXXXXXXXXXXXXXXXXXXXXX
+观看该项目可点击视频：[https://www.bilibili.com/video/BV1dV4y1T732/](http://https://www.bilibili.com/video/BV1dV4y1T732/)
 
 ### 项目介绍
 
