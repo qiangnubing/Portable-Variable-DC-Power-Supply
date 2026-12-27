@@ -1,3 +1,5 @@
+[English](README_EN.md) | **简体中文**
+
 # 便携式可调直流电源
 
 观看该项目可点击视频：[https://www.bilibili.com/video/BV1dV4y1T732/](https://www.bilibili.com/video/BV1dV4y1T732/)
